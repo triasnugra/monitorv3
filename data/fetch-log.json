@@ -1,49 +1,49 @@
 {
  "tn": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
+  "lastOk": "2026-12-13T05:57:42.548Z",
   "rows": 1245,
   "sha": "3e5f9293ed9ec4ed",
   "error": null
  },
  "tnv2": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
+  "lastOk": "2026-12-13T05:57:42.548Z",
   "rows": 1204,
   "sha": "336ac1f0cbad6522",
   "error": null
  },
  "tnv2c2": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
+  "lastOk": "2026-12-13T05:57:42.548Z",
   "rows": 340,
   "sha": "95d64b4da7fdc1b2",
   "error": null
  },
  "dseek": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
+  "lastOk": "2026-12-13T05:57:42.548Z",
   "rows": 32,
   "sha": "aa4027f4006cab61",
   "error": null
  },
  "chatgpt": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
-  "rows": 1037,
-  "sha": "4ff8b7e6e71587ea",
+  "lastOk": "2026-12-13T05:57:42.548Z",
+  "rows": 1050,
+  "sha": "80f1fb561f2b6fdc",
   "error": null
  },
  "crypto": {
   "ok": true,
-  "lastOk": "2026-12-12T14:47:57.208Z",
-  "rows": 1305,
-  "sha": "8ad1ae0954217aad",
+  "lastOk": "2026-12-13T05:57:42.548Z",
+  "rows": 1316,
+  "sha": "ebc19b70a4ef8926",
   "error": null
  },
  "grox": {
   "ok": false,
   "error": "HTTP 404",
-  "lastTry": "2026-12-12T14:47:57.208Z"
+  "lastTry": "2026-12-13T05:57:42.548Z"
  }
 }
