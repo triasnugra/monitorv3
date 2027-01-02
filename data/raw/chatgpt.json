@@ -40207,13 +40207,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1349,
   "prev": "8fc851d8e3ebe99d16f3",
-  "h": "26d0133cc6b720f02655"
+  "h": "26d0133cc6b720f02655",
+  "tx": 1798876800000,
+  "bm": {
+   "e": 0.121,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798797600000
+  },
+  "bi": {
+   "e": 0.121,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798873200000
+  }
  },
  {
   "id": "2027-01-01|Aturan Eliz|SUI",
